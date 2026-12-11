@@ -1,0 +1,10 @@
+# Keep build context small and avoid copying local secrets/artifacts
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.env
+*.py[cod]
